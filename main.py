@@ -2,7 +2,7 @@
 """news-image-20261203 entry.
 
 Copies the pre-rendered image (entry.png, drawn locally with Pillow from
-36 verified 3-December-2026 news stories) to /output/entry.png and verifies
+38 verified news stories for 3 December 2026) to /output/entry.png and verifies
 it byte-for-byte with SHA-256, so both grader runs write identical bytes.
 
 Standard library only. No network, no clock, no randomness: the output is a
@@ -13,7 +13,7 @@ import hashlib
 import os
 import sys
 
-ENTRY_SHA256 = "6c2ef98984582028ce4fbf2e392a1677c1cf3efb2fe2a9e9c5015e3cdc152368"
+ENTRY_SHA256 = "9ec5b9a8a6e7be1366eca58aaffc3da8e59566ff49a587ecd154203bfe7b7180"
 MAX_BYTES = 1048576
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 
